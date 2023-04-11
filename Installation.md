@@ -1,12 +1,106 @@
+## Manually
+> Note: We do not recommend this method if you want to get auto-updating from package managers and have more platforms supported.
+### X86_64 or ARM64 (M1/M2) Linux / macOS
+```bash
+curl -s https://raw.githubusercontent.com/kubescape/kubescape/master/install.sh | /bin/bash
+```
+
+### X86_64 Windows
+You must have PowerShell v5.0 or higher:
+```powershell
+iwr -useb https://raw.githubusercontent.com/kubescape/kubescape/master/install.ps1 | iex
+```
+
+If you get an error, you may need to change the execution policy:
+```powershell
+Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+```
+
+## openSUSE
+> Note: openSUSE community-supported.
+
+```bash
+sudo zypper refresh
+sudo zypper install kubescape
+```
+
+## Arch
+> Note: kubescape-bin is AUR community-supported.
+
+```bash
+yay -S kubescape-bin
+```
+
 ## Homebrew
+> Note: The kubescape delivered by [official Homebrew](https://formulae.brew.sh/formula/kubescape#default) comes with git disabled.
+
 ```bash
 brew install kubescape
 ```
-
-The kubescape delivered by [official Homebrew](https://formulae.brew.sh/formula/kubescape#default) comes with git disabled.
 
 If you want to have the git enabled one, you can install via the [homebrew-tap](https://github.com/kubescape/homebrew-tap):
 ```bash
 brew tap kubescape/tap
 brew install kubescape-cli
 ```
+
+## Ubuntu
+```bash
+sudo add-apt-repository ppa:kubescape/kubescape
+sudo apt update
+sudo apt install kubescape
+```
+
+## Other Debian-based or RPM-based Linux Distros
+Please follow the [guidelines here](https://software.opensuse.org/download.html?project=home%3Akubescape&package=kubescape).
+
+## Chocolatey
+```powershell
+choco install kubescape
+```
+
+## Scoop
+```powershell
+scoop install kubescape
+```
+
+## Krew
+```bash
+kubectl krew update
+kubectl krew install kubescape
+kubectl kubescape
+```
+
+## snap
+> Note: If installed using snap, the executable is called cli-kubescape and not kubescape.
+
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/cli-kubescape)
+
+## NixOS or with nix
+> Note: This method is community-supported. If you are having trouble, please reach out to [NixOS support](https://nixos.wiki/wiki/Support)
+
+You can use `nix` on Linux or macOS.
+
+Try it out in an ephemeral shell: `nix-shell -p kubescape`
+
+NixOS:
+
+```
+  # your other config ...
+  environment.systemPackages = with pkgs; [
+    # your other packages ...
+    kubescape
+  ];
+```
+
+home-manager:
+
+```
+  # your other config ...
+  home.packages = with pkgs; [
+    # your other packages ...
+    kubescape
+  ];
+```
+
+Or, to your profile (not preferred): `nix-env --install -A nixpkgs.kubescape`
