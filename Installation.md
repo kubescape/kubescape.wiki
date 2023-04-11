@@ -1,4 +1,4 @@
-# Install via Homebrew
+# Via Homebrew
 ```bash
 brew install kubescape
 ```
