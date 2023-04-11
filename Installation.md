@@ -60,6 +60,7 @@ choco install kubescape
 ```
 
 ## Scoop
+> Note: Scoop community-supported.
 ```powershell
 scoop install kubescape
 ```
@@ -71,7 +72,7 @@ kubectl krew install kubescape
 kubectl kubescape
 ```
 
-## snap
+## Snap
 > Note: If installed using snap, the executable is called cli-kubescape and not kubescape.
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/cli-kubescape)
