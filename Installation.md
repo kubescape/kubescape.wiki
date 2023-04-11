@@ -25,8 +25,11 @@ sudo zypper install kubescape
 ```
 
 ## Arch
+```bash
+yay -S kubescape
+```
+If you would like to save some time and do not want to compile, install `kubescape-bin` instead:
 > Note: kubescape-bin is AUR community-supported.
-
 ```bash
 yay -S kubescape-bin
 ```
