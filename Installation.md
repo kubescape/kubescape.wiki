@@ -1,5 +1,5 @@
 ## Manually
-> Note: We do not recommend this method if you want to get auto-updating from package managers and have more platforms supported.
+> Note: We do not recommend this method if you want to get auto-updating from package managers or have more platforms supported.
 ### X86_64 or ARM64 (M1/M2) Linux / macOS
 ```bash
 curl -s https://raw.githubusercontent.com/kubescape/kubescape/master/install.sh | /bin/bash
