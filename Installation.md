@@ -31,13 +31,6 @@ sudo zypper install kubescape
 yay -S kubescape-bin
 ```
 
-## Homebrew
-> Note: The kubescape delivered by [official Homebrew](https://formulae.brew.sh/formula/kubescape#default) comes with git disabled.
-
-```bash
-brew install kubescape
-```
-
 If you want to have the git enabled one, you can install via the [homebrew-tap](https://github.com/kubescape/homebrew-tap):
 ```bash
 brew tap kubescape/tap
@@ -53,6 +46,13 @@ sudo apt install kubescape
 
 ## Other Debian-based or RPM-based Linux Distros
 Please follow the [guidelines here](https://software.opensuse.org/download.html?project=home%3Akubescape&package=kubescape).
+
+## Homebrew
+> Note: The kubescape delivered by [official Homebrew](https://formulae.brew.sh/formula/kubescape#default) comes with git disabled.
+
+```bash
+brew install kubescape
+```
 
 ## Chocolatey
 ```powershell
