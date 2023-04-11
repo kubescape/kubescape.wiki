@@ -34,12 +34,6 @@ If you would like to save some time and do not want to compile, install `kubesca
 yay -S kubescape-bin
 ```
 
-If you want to have the git enabled one, you can install via the [homebrew-tap](https://github.com/kubescape/homebrew-tap):
-```bash
-brew tap kubescape/tap
-brew install kubescape-cli
-```
-
 ## Ubuntu
 ```bash
 sudo add-apt-repository ppa:kubescape/kubescape
@@ -55,6 +49,12 @@ Please follow the [guidelines here](https://software.opensuse.org/download.html?
 
 ```bash
 brew install kubescape
+```
+
+If you want to have the git enabled one, you can install via the [homebrew-tap](https://github.com/kubescape/homebrew-tap):
+```bash
+brew tap kubescape/tap
+brew install kubescape-cli
 ```
 
 ## Chocolatey
