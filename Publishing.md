@@ -30,10 +30,10 @@ We link the packaging repo to Snapcraft build service and use [Snapcraft buildin
 
 Packaging repository includes the following formats:
 ### [RPM](https://github.com/HollowMan6/packaging/blob/main/kubescape_obs.spec)
-Distributed via [openSUSE build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
+Distributed via [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
 ### [Debian](https://github.com/HollowMan6/packaging/tree/main/deb/debian)
-Distributed via [Ubuntu PPA](https://launchpad.net/~kubescape/+archive/ubuntu/kubescape) and [openSUSE build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
+Distributed via [Ubuntu PPA](https://launchpad.net/~kubescape/+archive/ubuntu/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
 ### [AUR](https://github.com/HollowMan6/packaging/blob/main/PKGBUILD)
-Distributed via [AUR](https://aur.archlinux.org/packages/kubescape) and [openSUSE build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
+Distributed via [AUR](https://aur.archlinux.org/packages/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
 ### [snap](https://github.com/HollowMan6/packaging/tree/main/snap)
 Distributed via [snapcraft store](https://snapcraft.io/cli-kubescape).
