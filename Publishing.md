@@ -24,9 +24,11 @@ Homebrew-tap has a [workflow](https://github.com/kubescape/homebrew-tap/blob/mai
 
 ## [Other packaging](https://github.com/HollowMan6/packaging)
 Packaging repository includes the following formats:
-- [Debian](https://github.com/HollowMan6/packaging/tree/main/deb/debian)
-- [RPM](https://github.com/HollowMan6/packaging/blob/main/kubescape.spec)
-- [AUR](https://github.com/HollowMan6/packaging/blob/main/PKGBUILD)
-- [snap](https://github.com/HollowMan6/packaging/tree/main/snap)
+- [RPM](https://github.com/HollowMan6/packaging/blob/main/kubescape.spec): Distributed via [openSUSE build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
+- [Debian](https://github.com/HollowMan6/packaging/tree/main/deb/debian): Distributed via [openSUSE build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
+- [AUR](https://github.com/HollowMan6/packaging/blob/main/PKGBUILD): Distributed via [AUR](https://aur.archlinux.org/packages/kubescape) and [openSUSE build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
+- [snap](https://github.com/HollowMan6/packaging/tree/main/snap): Distributed via [snapcraft store](https://snapcraft.io/cli-kubescape).
 
-Packaging has a [workflow](https://github.com/HollowMan6/packaging/blob/main/.github/workflows/release.yml) that can auto bump the kubescape version in its own repository packaging scripts. That workflow will get triggered automatically by the [kubescape post release workflow](https://github.com/kubescape/kubescape/blob/master/.github/workflows/03-post-release.yaml) once a new release of kubescape is made.
+Packaging has a [workflow](https://github.com/HollowMan6/packaging/blob/main/.github/workflows/release.yml) that can auto bump the kubescape version in its own repository packaging scripts. That workflow will get triggered automatically by the [kubescape post release workflow](https://github.com/kubescape/kubescape/blob/master/.github/workflows/03-post-release.yaml) once a new release of kubescape is made. The workflow will also upload the updated source code to the stated place for building and distribution.
+
+We link the packaging repo to Snapcraft build service and use [Snapcraft building from GitHub](https://snapcraft.io/docs/build-from-github), so that snap will get built automatically each time a new commit is made to the packaging repo.
