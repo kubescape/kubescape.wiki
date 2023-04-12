@@ -36,7 +36,7 @@ Packaging repository includes the following formats:
 Distributed via [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
 ### [Debian](https://github.com/HollowMan6/packaging/tree/main/deb/debian)
 Distributed via [Ubuntu PPA](https://launchpad.net/~kubescape/+archive/ubuntu/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
-### [AUR](https://github.com/HollowMan6/packaging/blob/main/PKGBUILD)
+### [Arch](https://github.com/HollowMan6/packaging/blob/main/PKGBUILD)
 Distributed via [AUR](https://aur.archlinux.org/packages/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
-### [snap](https://github.com/HollowMan6/packaging/tree/main/snap)
+### [Snap](https://github.com/HollowMan6/packaging/tree/main/snap)
 Distributed via [snapcraft store](https://snapcraft.io/cli-kubescape).
