@@ -25,18 +25,18 @@ Krew plugin gets updated automatically after each release, with the help of the 
 ## [Homebrew-tap](https://github.com/kubescape/homebrew-tap/blob/main/.github/workflows/release.yml)
 Homebrew-tap has a [workflow](https://github.com/kubescape/homebrew-tap/blob/main/.github/workflows/release.yml) that can auto bump the kubescape version in its own repository. That workflow will get triggered automatically by the [kubescape post release workflow](https://github.com/kubescape/kubescape/blob/master/.github/workflows/03-post-release.yaml) once a new release of kubescape is made.
 
-## [Other packaging](https://github.com/HollowMan6/packaging)
+## [Other packaging](https://github.com/kubescape/packaging)
 
-Packaging has a [workflow](https://github.com/HollowMan6/packaging/blob/main/.github/workflows/release.yml) that can auto bump the kubescape version in its own repository packaging scripts. That workflow will get triggered automatically by the [kubescape post release workflow](https://github.com/kubescape/kubescape/blob/master/.github/workflows/03-post-release.yaml) once a new release of kubescape is made. The workflow will also upload the updated source code to the stated place for building and distribution.
+Packaging has a [workflow](https://github.com/kubescape/packaging/blob/main/.github/workflows/release.yml) that can auto bump the kubescape version in its own repository packaging scripts. That workflow will get triggered automatically by the [kubescape post release workflow](https://github.com/kubescape/kubescape/blob/master/.github/workflows/03-post-release.yaml) once a new release of kubescape is made. The workflow will also upload the updated source code to the stated place for building and distribution.
 
 We link the packaging repo to Snapcraft build service and use [Snapcraft building from GitHub](https://snapcraft.io/docs/build-from-github), so that snap will get built automatically each time a new commit is made to the packaging repo.
 
 Packaging repository includes the following formats:
-### [RPM](https://github.com/HollowMan6/packaging/blob/main/kubescape_obs.spec)
+### [RPM](https://github.com/kubescape/packaging/blob/main/kubescape_obs.spec)
 Distributed via [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
-### [Debian](https://github.com/HollowMan6/packaging/tree/main/deb/debian)
+### [Debian](https://github.com/kubescape/packaging/tree/main/deb/debian)
 Distributed via [Ubuntu PPA](https://launchpad.net/~kubescape/+archive/ubuntu/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
-### [Arch](https://github.com/HollowMan6/packaging/blob/main/PKGBUILD)
+### [Arch](https://github.com/kubescape/packaging/blob/main/PKGBUILD)
 Distributed via [AUR](https://aur.archlinux.org/packages/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
-### [Snap](https://github.com/HollowMan6/packaging/tree/main/snap)
+### [Snap](https://github.com/kubescape/packaging/tree/main/snap)
 Distributed via [snapcraft store](https://snapcraft.io/cli-kubescape).
