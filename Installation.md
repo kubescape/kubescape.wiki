@@ -58,12 +58,13 @@ brew install kubescape-cli
 ```
 
 ## Chocolatey
+> Note: Chocolatey [community-supported](https://community.chocolatey.org/packages/kubescape).
 ```powershell
 choco install kubescape
 ```
 
 ## Scoop
-> Note: Scoop community-supported.
+> Note: Scoop [community-supported](https://scoop.sh/#/apps?q=kubescape&s=0&d=1&o=true&id=1f5ae05eaafe3e7a26505f0889101e0da91ffe91).
 ```powershell
 scoop install kubescape
 ```
@@ -81,11 +82,11 @@ kubectl kubescape
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/cli-kubescape)
 
 ## NixOS or with nix
-> Note: This method is community-supported. If you are having trouble, please reach out to [NixOS support](https://nixos.wiki/wiki/Support)
+> Note: This method is community-supported. If you are having trouble, please reach out to [NixOS support](https://nixos.wiki/wiki/Support).
 
 You can use `nix` on Linux or macOS.
 
-Try it out in an ephemeral shell: `nix-shell -p kubescape`
+Try it out in an ephemeral shell: `nix-shell -p kubescape`.
 
 NixOS:
 
@@ -107,4 +108,4 @@ home-manager:
   ];
 ```
 
-Or, to your profile (not preferred): `nix-env --install -A nixpkgs.kubescape`
+Or, to your profile (not preferred): `nix-env --install -A nixpkgs.kubescape`.
