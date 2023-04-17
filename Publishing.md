@@ -39,4 +39,4 @@ Distributed via [Ubuntu PPA](https://launchpad.net/~kubescape/+archive/ubuntu/ku
 ### [Arch](https://github.com/kubescape/packaging/blob/main/PKGBUILD)
 Distributed via [AUR](https://aur.archlinux.org/packages/kubescape) and [openSUSE Open Build Service](https://build.opensuse.org/package/show/home:kubescape/kubescape).
 ### [Snap](https://github.com/kubescape/packaging/tree/main/snap)
-Distributed via [snapcraft store](https://snapcraft.io/cli-kubescape).
+Distributed via [snapcraft store](https://snapcraft.io/kubescape).
