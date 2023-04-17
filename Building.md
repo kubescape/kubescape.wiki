@@ -55,7 +55,7 @@
 
 We have created a [Killercoda scenario](https://killercoda.com/suhas-gumma/scenario/kubescape-build-for-development) that you can use to experiment building Kubescape from source.
 
-When you start the scenario, a script will clone the Kubescape repository and [execute a Linux build steps](https://github.com/kubescape/kubescape#build-on-linuxmacos).  The entire process executes multiple commands in order: it takes around 5-6 minutes to complete.
+When you start the scenario, a script will clone the Kubescape repository and [execute a Linux build steps](#build-on-linuxmacos).  The entire process executes multiple commands in order: it takes around 5-6 minutes to complete.
 
 How to use the build playground:
 
