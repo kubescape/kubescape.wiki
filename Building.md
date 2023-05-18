@@ -1,3 +1,13 @@
+## Prerequisite
+
+1. Setup [Golang compiling environment](https://go.dev/doc/install)
+2. Setup [Git](https://git-scm.com/downloads)
+3. Clone this repository
+```bash
+git clone https://github.com/kubescape/kubescape
+cd kubescape
+```
+
 ## Build on Windows
 
 1. Install MSYS2 & build libgit _(needed only for the first time)_
@@ -25,13 +35,12 @@
 ## Build on Linux/MacOS
 
 1. Install libgit2 dependency _(needed only for the first time)_
-   
-    ```
+    > **Note**:
+    > `cmake` and `pkg-config` is required to build libgit2. You can install it by running `sudo apt-get install cmake pkg-config` (Linux) or `brew install cmake pkg-config` (macOS).
+
+    ```bash
     make libgit2
     ```
-
-> **Note**  
-> `cmake` is required to build libgit2. You can install it by running `sudo apt-get install cmake` (Linux) or `brew install cmake` (macOS).
 
 2. Build kubescape
 
@@ -50,6 +59,12 @@
     ```
     make test
     ```
+
+## After building
+
+Now the kubescape binary should be available in your current directory and you can interact with it using `./kubescape`.
+
+You can set up [minikube](https://minikube.sigs.k8s.io/docs/start/) locally to test Kubernetes cluster scanning. Check [here](https://github.com/kubescape/kubescape/blob/master/docs/getting-started.md#usage) for usages of kubescape.
 
 ## Build Kubescape in a pre-configured playground
 
