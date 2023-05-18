@@ -48,7 +48,7 @@ go build -tags=static .
     > You can install MSYS2 separately by running `build.bat install` and build libgit2 separately by running `build.bat build`
 
     ```
-    build.bat all
+    .\build.bat all
     ```
 
 
