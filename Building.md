@@ -1,6 +1,6 @@
 ## Prerequisite
 
-1. Setup [Golang compiling environment](https://go.dev/doc/install)
+1. Setup [Golang compiling environment](https://go.dev/doc/install) (Golang ≥ 1.19)
 2. Setup [Git](https://git-scm.com/downloads)
 3. Clone this repository
 ```bash
