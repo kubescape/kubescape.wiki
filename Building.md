@@ -45,10 +45,10 @@ go build -tags=static .
 
 1. Install MSYS2 & build libgit _(needed only for the first time)_
     > **Note**  
-    > You can install MSYS2 separately by running `build.bat install` and build libgit2 separately by running `build.bat build`
+    > You can install MSYS2 separately by running `build.ps1 install` and build libgit2 separately by running `build.ps1 build`
 
     ```
-    .\build.bat all
+    .\build.ps1 all
     ```
 
 
