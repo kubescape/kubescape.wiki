@@ -12,51 +12,8 @@ cd kubescape
 ## Minimum build
 
 ```
-go build -tags=static .
+go build .
 ```
-
-## Build with git enabled 
-> **Note**  
-> For performance reasons it's better to build with libgit2 when **scanning git repos**.
-
-### Linux/MacOS
-
-1. Install libgit2 dependency _(needed only for the first time)_
-    > **Note**  
-    > `cmake` and `pkg-config` are required to build libgit2. You can install them by running `sudo apt-get install cmake pkg-config` (Linux) or `brew install cmake pkg-config` (macOS).
-
-    ```
-    make libgit2
-    ```
-
-2. Build kubescape
-
-    ```
-    make build
-    ```
-
-3. Test
-
-    ```
-    make test
-    ```
-
-### Windows
-
-1. Install MSYS2 & build libgit _(needed only for the first time)_
-    > **Note**  
-    > You can install MSYS2 separately by running `build.ps1 install` and build libgit2 separately by running `build.ps1 build`
-
-    ```
-    .\build.ps1 all
-    ```
-
-
-2. Build kubescape
-
-    ```
-    make build
-    ```
 
 ## After building
 
